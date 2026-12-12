@@ -1,0 +1,4 @@
+interface:
+  display_name: "magic-model-create · 3D по референсу"
+  short_description: "Создание 3D-модели с точными профилями и фасками"
+  default_prompt: "$magic-model-create Создай 3D-модель по приложенным референсам, проработай скосы и сопряжения, проверь силуэт и блики крупным планом."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "magic-model-refine · Правка 3D-модели"
+  short_description: "Правка формы, фасок, нормалей и видимой гранёности"
+  default_prompt: "$magic-model-refine Доработай существующую 3D-модель, убери видимую гранёность, сохрани пропорции и сравни силуэт и блики до и после."
